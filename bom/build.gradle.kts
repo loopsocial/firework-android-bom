@@ -5,12 +5,10 @@ plugins {
 
 bomGenerator {
     // region Firework SDK
-    val fireworkSdkVersion = "6.37.2"
+    val fireworkSdkVersion = "6.38.1"
     includeDependency("com.firework", "sdk", fireworkSdkVersion)
 
     includeDependency("com.firework.external.imageloading", "glide", fireworkSdkVersion)
-    includeDependency("com.firework.external.imageloading", "picasso", fireworkSdkVersion)
-    includeDependency("com.firework.external.livestream", "multiHostPlayer", fireworkSdkVersion)
     includeDependency("com.firework.external.livestream", "singleHostPlayer", fireworkSdkVersion)
     // endregion
 
@@ -19,8 +17,6 @@ bomGenerator {
     includeDependency("com.firework.core.di", "di-android", "8.0.3")
     includeDependency("com.firework.core", "event-bus", "7.0.0")
     includeDependency("com.firework.core", "gql", "7.0.3")
-    includeDependency("com.firework.core", "image-loader", "7.0.4")
-    includeDependency("com.firework.core", "json", "7.0.0")
     includeDependency("com.firework.core", "logger", "8.1.0")
     includeDependency("com.firework.core", "player", "8.4.1")
     includeDependency("com.firework.core", "storage", "7.0.1")

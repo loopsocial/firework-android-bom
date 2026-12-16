@@ -12,7 +12,7 @@ Using the BoM version, the app doesn't need to define the dependencies versions,
 ## Latest release
 
 ```kotlin
-val fireworkBomVersion = "2026.12.04"
+val fireworkBomVersion = "2026.12.16"
 implementation(platform("com.firework:firework-bom:$fireworkBomVersion"))
 ```
 
@@ -20,15 +20,13 @@ implementation(platform("com.firework:firework-bom:$fireworkBomVersion"))
 
 | Dependency                                        | Version |
 | :------------------------------------------------ | :------ |
-| com.firework:sdk                                  | 6.37.2  |
-| com.firework.external.imageloading:glide          | 6.37.2  |
-| com.firework.external.livestream:singleHostPlayer | 6.37.2  |
+| com.firework:sdk                                  | 6.38.1  |
+| com.firework.external.imageloading:glide          | 6.38.1  |
+| com.firework.external.livestream:singleHostPlayer | 6.38.1  |
 | com.firework.core.di:di-core                      | 8.0.3   |
 | com.firework.core.di:di-android                   | 8.0.3   |
 | com.firework.core:event-bus                       | 7.0.0   |
 | com.firework.core:gql                             | 7.0.3   |
-| com.firework.core:image-loader                    | 7.0.4   |
-| com.firework.core:json                            | 7.0.0   |
 | com.firework.core:logger                          | 8.1.0   |
 | com.firework.core:player                          | 8.4.1   |
 | com.firework.core:storage                         | 7.0.1   |
